@@ -1,0 +1,119 @@
+/* יומן שדה — greybox. Layout and feedback only; the ink-and-paper look comes after the style review. */
+
+.loading { margin: auto; color: var(--muted); }
+.screen { display: flex; flex-direction: column; min-block-size: 0; flex: 1; inline-size: min(100%, 760px); align-self: center; }
+.scroll { flex: 1; overflow-y: auto; padding: 8px 12px; display: flex; flex-direction: column; gap: 10px; }
+.scroll > * { flex-shrink: 0; } /* a column flex container must not squeeze pages and cut their text */
+
+/* Top bar */
+.hud { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-block-end: 1px solid var(--line); }
+.hud .title { flex: 1; font-size: 1rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.meter { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; font-size: 0.9rem; white-space: nowrap; }
+.points { display: inline-flex; gap: 4px; }
+.points i { inline-size: 12px; block-size: 12px; border-radius: 50%; background: var(--accent); }
+.points i.used { background: var(--surface-2); outline: 1px solid var(--line); }
+
+/* Situations and monsters */
+.target { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; cursor: pointer; position: relative; }
+.target.armed { border-color: var(--accent); }
+.target .text { font-size: 0.95rem; line-height: 1.4; }
+.target .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.cues { display: flex; flex-wrap: wrap; gap: 4px; }
+.cue { font-size: 0.78rem; padding: 1px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+.clock { font-size: 0.8rem; font-weight: 700; color: var(--warn); white-space: nowrap; }
+.clock.urgent { color: var(--bad); }
+.databar { display: flex; gap: 3px; inline-size: 96px; }
+.databar i { flex: 1; block-size: 8px; border-radius: 4px; background: var(--surface-2); }
+.databar i.on { background: var(--good); }
+.monster { border-style: dashed; }
+.monster .says { font-family: var(--font-title); font-size: 1.05rem; font-weight: 700; }
+.monster .from { font-size: 0.8rem; color: var(--muted); }
+.float { position: absolute; inset-block-start: 6px; inset-inline-start: 10px; font-weight: 800; font-size: 0.9rem; padding: 2px 10px; border-radius: 999px; background: var(--bg); animation: rise 1.4s ease-out forwards; pointer-events: none; }
+.float.good { color: var(--good); }
+.float.bad { color: var(--bad); }
+.float.warn { color: var(--warn); }
+@keyframes rise { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(-18px); } }
+
+/* Hand */
+.hand .card { inline-size: 112px; block-size: 120px; flex: 0 0 auto; cursor: pointer; padding: 8px; transition: transform 0.12s; }
+/* A long single Hebrew word must not overflow or break mid-word: smaller type instead. */
+.card .name.tight { font-size: 0.86rem; }
+.card .name.tighter { font-size: 0.76rem; }
+.hand { display: flex; gap: 6px; overflow-x: auto; padding-block: 4px; scrollbar-width: none; }
+.hand .card.lifted { transform: translateY(-8px); border-color: var(--accent); }
+.card .en { font-size: 0.72rem; color: var(--muted); }
+.actions { display: flex; gap: 8px; align-items: center; }
+.actions .hint { flex: 1; font-size: 0.82rem; color: var(--muted); }
+
+/* Setup, reward and end screens */
+.lesson-pick { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.lesson-pick input { inline-size: 22px; block-size: 22px; accent-color: var(--accent); }
+.lesson-pick .n { color: var(--muted); font-size: 0.8rem; margin-inline-start: auto; }
+.route { display: flex; flex-wrap: wrap; gap: 4px; }
+.offers { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.offers .card { inline-size: auto; block-size: auto; min-block-size: 96px; cursor: pointer; }
+.page { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 0.9rem; }
+.page.torn, .page.missing { border-color: var(--bad); }
+.page .why { color: var(--muted); }
+.page .quote { font-size: 0.8rem; color: var(--muted); }
+.verdict { font-size: 1.6rem; }
+.big { font-size: 1.05rem; }
+
+/* Focus: one situation is read in full, the others fold to a line with their clock. */
+.target.folded { gap: 4px; padding-block: 8px; }
+.target.folded .text.compact { font-size: 0.92rem; color: var(--muted); }
+.target.focused .text { font-size: 1.1rem; }
+
+/* One-time coach hints */
+.coach { background: var(--surface-2); border: 1px dashed var(--accent); border-radius: var(--radius); padding: 8px 12px; font-size: 0.95rem; cursor: pointer; }
+
+/* Overlays drawn on a page when it resolves */
+.stamp-overlay { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.stamp-overlay .seal { position: relative; inline-size: 96px; block-size: 96px; display: grid; place-items: center; transform: rotate(-12deg); }
+.stamp-overlay .seal svg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
+.stamp-overlay .stamp-word { position: relative; font-size: 1.6rem; font-weight: 800; }
+.stamp-overlay .ink-check { inline-size: 84px; block-size: 84px; }
+.ink-check path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 0.3s ease-out forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+.hand .card { inline-size: 118px; block-size: 128px; }
+.card .name { font-size: 1.05rem; }
+
+/* The tray holds the hand: it must never grow wider than the screen. */
+.screen, .scroll, .tray, .hand { min-inline-size: 0; }
+.tray { display: flex; flex-direction: column; gap: 8px; padding: 8px 12px calc(10px + var(--safe-bottom)); }
+/* On a phone the whole hand of 5 is visible: two rows (3 + 2), names only. */
+@media (max-width: 520px) {
+  .hand { overflow: visible; flex-wrap: wrap; }
+  .hand .card { flex: 1 1 calc(33% - 6px); inline-size: auto; min-inline-size: 0; block-size: 62px; padding: 6px; display: grid; place-items: center; }
+  .hand .card.lifted { transform: translateY(-4px); }
+  .hand .card .name { font-size: 0.95rem; text-align: center; }
+  .hand .card .name.tight { font-size: 0.85rem; }
+  .hand .card .name.tighter { font-size: 0.76rem; }
+  .hand .card .en, .hand .card .he { display: none; }
+}
+.card .he { font-size: 0.75rem; color: var(--muted); }
+.meter.time { display: inline-flex; align-items: center; gap: 4px; }
+.cause { font-weight: 600; }
+.quote .source { display: block; white-space: nowrap; font-size: 0.8rem; color: var(--muted); }
+.scene-wrap svg { display: block; inline-size: 100%; block-size: auto; }
+
+/* Several notes on one page sit side by side instead of on top of each other. */
+.floats { position: absolute; inset-block-start: 6px; inset-inline: 10px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px 8px; pointer-events: none; z-index: 2; }
+.floats .float { position: static; }
+.site-lesson.debt { color: var(--bad); font-weight: 600; }
+@media (max-width: 520px) {
+  /* A Latin-only name (TMS, fMRI) keeps its Hebrew term even on the small hand cards. */
+  .hand .card .he { display: block; font-size: 0.68rem; line-height: 1.1; text-align: center; }
+}
+
+/* A wrong play teaches: why it was wrong, a clue, and after two misses the answer. */
+.teach { display: flex; flex-direction: column; gap: 4px; padding: 8px 10px; border: 1px dashed var(--line); border-radius: var(--radius); background: var(--surface-2); font-size: 0.92rem; line-height: 1.45; text-align: start; }
+.teach .why-wrong { color: var(--bad); }
+.teach .clue { color: var(--fg); font-weight: 600; }
+.teach .truth { color: var(--good); font-weight: 700; }
+.teach .truth-where { font-size: 0.82rem; color: var(--muted); }
+.hint-btn { align-self: flex-start; }
+.teach.gone { border-color: var(--bad); }
+.card.truth { border-color: var(--good); box-shadow: 0 0 0 3px var(--good); }
+.target .row { flex-wrap: wrap; } /* a long clock line wraps instead of squeezing the data bar */

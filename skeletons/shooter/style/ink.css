@@ -1,0 +1,62 @@
+/* ליל הארכיון in ink & paper: a lamp-lit archive at night. Notes stay on light paper slips (dark ink,
+   easy to read while they move); the ink creatures cling to their corners. Fonts, palette and base
+   rules come from kit/ink.css (loaded first). */
+
+body.ink .set-name { font-family: var(--font-hand); font-weight: 700; font-size: 1.35rem; line-height: 1.2; color: var(--fg); }
+body.ink .budget { font-family: var(--font-ui); }
+body.ink .meter .pot { display: inline-block; inline-size: 20px; block-size: 22px; background: center / contain no-repeat; vertical-align: -4px; margin-inline-end: 2px; }
+
+/* The archive: dark shelves under the lamp (background set by the view), lanes as dim aisles. */
+body.ink .archive { border-block: 1.5px solid var(--fg); background-color: #2b2219; background-size: 180px 120px, cover; background-repeat: repeat, no-repeat; }
+body.ink .lane { border-inline: 1px dashed #e9d7ae2e; }
+body.ink .between { font-family: var(--font-hand); font-size: 2rem; color: #f5e6c5; }
+body.ink .stain-flash { font-family: var(--font-hand); font-size: 2.2rem; color: #e48b77; }
+
+/* A misfiled note: a paper slip, slightly askew, with its ink creature on the corner. */
+body.ink .blot {
+  overflow: visible; padding: 8px 10px 6px; border-radius: 2px;
+  background-color: #f8eed6; border: 1px solid #b9a175; box-shadow: 2px 3px 0 #0000004d;
+  background-image: repeating-linear-gradient(transparent 0 19px, #9fb3c233 19px 20px);
+}
+body.ink .blot:nth-child(odd) { transform: rotate(-1deg); }
+body.ink .blot:nth-child(even) { transform: rotate(0.8deg); }
+body.ink .blot .note { font-family: var(--font-ui); font-weight: 600; font-size: 0.95rem; line-height: 1.3; color: var(--fg); padding-inline-start: 26px; overflow: hidden; }
+body.ink .blot .creature { position: absolute; inset-block-start: -14px; inset-inline-start: -2px; inline-size: 38px; block-size: 38px; background: center / contain no-repeat; pointer-events: none; }
+body.ink .blot.aimed { border-color: var(--accent); box-shadow: 0 0 0 3px #e48b77, 2px 3px 0 #0000004d; }
+/* After a misfile the slip is torn along its bottom edge. */
+body.ink .blot.split {
+  border-style: solid; border-color: var(--bad);
+  clip-path: polygon(0 -20px, 100% -20px, 100% 100%, 92% 94%, 84% 100%, 76% 94%, 68% 100%, 60% 94%, 52% 100%, 44% 94%, 36% 100%, 28% 94%, 20% 100%, 12% 94%, 4% 100%, 0 96%);
+}
+body.ink .splat { background: center / contain no-repeat; border-radius: 0; }
+body.ink .tell-banner { background: #fff8e6; border: 1.5px solid var(--bad); border-radius: 2px; box-shadow: 2px 2px 0 #8967443d; font-family: var(--font-ui); }
+
+/* The desk: the ledger at the bottom, two wooden drawers with paper labels, the shelf behind. */
+body.ink .desk { position: relative; background: var(--surface); border-block-start: 6px solid #6b4a2b; }
+body.ink .slot {
+  position: relative; min-block-size: 68px; border-radius: 3px; color: var(--fg);
+  background: linear-gradient(180deg, #a77a4c, #8a613a); border: 1.5px solid #4a3220; box-shadow: inset 0 0 0 3px #b98c5b55, 2px 3px 0 #0000003d;
+}
+body.ink .slot .name { background: #f8eed6; border: 1px solid #4a3220; padding: 2px 10px; border-radius: 1px; font-family: var(--font-ui); font-weight: 700; font-size: 0.95rem; }
+body.ink .slot::after { content: ''; position: absolute; inset-block-end: 7px; inset-inline: 42%; block-size: 5px; border-radius: 3px; background: #c9a24b; box-shadow: 0 1px 0 #4a3220; }
+body.ink .slot .sub { color: #f8eed6; }
+body.ink .slot.armed { border-color: var(--accent); box-shadow: 0 0 0 3px #e48b77, 2px 3px 0 #0000003d; }
+body.ink .slot.reloading { opacity: 0.7; }
+body.ink .drawer { background: linear-gradient(180deg, #a77a4c, #8a613a); border: 1px solid #4a3220; color: var(--fg); border-radius: 3px; }
+body.ink .drawer .chip, body.ink .drawer > span { background: #f8eed6; padding: 0 6px; }
+body.ink .drawer.lifted { border-color: var(--accent); box-shadow: 0 0 0 3px #e48b77; }
+body.ink .slot.truth, body.ink .drawer.truth { border-color: var(--good); box-shadow: 0 0 0 3px #50654c; }
+body.ink .archivist { position: absolute; inset-inline-end: 6px; inset-block-start: 76px; inline-size: 68px; block-size: 76px; background: center / contain no-repeat; pointer-events: none; }
+body.ink .hint { font-family: var(--font-ui); }
+
+/* End of the night: ledger lines. */
+body.ink .ledger-line { background: var(--surface); border: 1px solid var(--line); border-inline-start: 3px double var(--fg); border-radius: 2px; }
+
+/* A cleared wave: the lamps come up over the shelves. */
+body.ink .archive.lit { box-shadow: inset 0 0 0 999px #f5c97a26, inset 0 -40px 120px #f5c97a66; }
+body.ink .between .sub { font-family: var(--font-ui); color: #f5e6c5; }
+body.ink .dry-banner { background: #fff8e6; font-family: var(--font-ui); border-radius: 2px; }
+body.ink .rules p { font-family: var(--font-ui); color: var(--fg); }
+body.ink .ledger { background: var(--surface); border: 1px solid var(--line); border-inline-start: 3px double var(--fg); border-radius: 2px; padding: 10px 12px; }
+body.ink .ledger .record { font-family: var(--font-hand); font-size: 1.5rem; }
+body.ink .shelf { padding-inline-end: 76px; }

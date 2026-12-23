@@ -1,0 +1,1648 @@
+{
+ "skeleton": "shooter",
+ "version": 2,
+ "course": {
+  "slug": "nature",
+  "name": "בחזרה לטבע - חברה, סביבה ואהבה",
+  "id": "31c1705fa1324dcbb3556fb5cda57fb7"
+ },
+ "builtAt": "2026-12-21T15:45:14.021Z",
+ "lessons": [
+  {
+   "id": "a2d7d2831aec4b339ce63a2bd9953722",
+   "title": "שיעור 1",
+   "date": "2026-10-22"
+  },
+  {
+   "id": "5b82f701c6014d94951936d049462a71",
+   "title": "שיעור 2",
+   "date": "2026-10-29"
+  },
+  {
+   "id": "56078df6b06e48528d6c6c6f5e63969e",
+   "title": "שיעור 4",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "title": "שיעור 6",
+   "date": "2026-12-03"
+  }
+ ],
+ "drawers": [
+  {
+   "id": "a2d7d2.C8",
+   "label": "שינוי אקלים",
+   "english": "Climate change",
+   "definition": "שינוי בכל מערך האקלים: טמפרטורות, זרמים בים ומשטר רוחות. בממוצע ייתכן שתהיה התחממות, אבל אזורים מסוימים עלולים לקפוא.",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "family": "a2d7d2.G2"
+  },
+  {
+   "id": "a2d7d2.C11",
+   "label": "החור באוזון",
+   "english": "",
+   "definition": "אזורים שבהם שכבת האוזון (O3) באטמוספירה התפזרה. בגלל זה נכנסת יותר קרינה ועולה הסכנה לסרטן העור.",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "family": "a2d7d2.G2"
+  },
+  {
+   "id": "a2d7d2.C13",
+   "label": "בירוא יערות",
+   "english": "",
+   "definition": "כריתה ושריפה של יערות כדי לפנות שטח לתעשייה ולבנייה. כך נעלמים העצים שקולטים CO2 ופולטים חמצן, ונפלטים גזי חממה.",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "family": "a2d7d2.G2"
+  },
+  {
+   "id": "a2d7d2.C14",
+   "label": "הכחדת מינים",
+   "english": "",
+   "definition": "היעלמות של מינים. היא התרחשה לאורך כל ההיסטוריה, אבל בעשרות השנים האחרונות הקצב גבוה בהרבה מהקצב הטבעי.",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "family": "a2d7d2.G2"
+  },
+  {
+   "id": "a2d7d2.C7",
+   "label": "מינים פולשים",
+   "english": "",
+   "definition": "מינים שמגיעים לסביבה חדשה בלי אויבים טבעיים, משתלטים עליה ויכולים לחסל אוכלוסיות שלמות ולשבש את המאזן האקולוגי.",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "family": "a2d7d2.G2"
+  },
+  {
+   "id": "5b82f7.C6",
+   "label": "גישה ערכית-מוסרית",
+   "english": "",
+   "definition": "גישה שנשענת על קאנט: לכל בני האדם יש זכויות בסיסיות שאסור לשלול. לכן מדיניות סביבתית חייבת לא לפגוע בזכויות הבסיסיות של בני אדם.",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "family": "5b82f7.G3"
+  },
+  {
+   "id": "5b82f7.C7",
+   "label": "גישה תועלתנית",
+   "english": "",
+   "definition": "גישה של בנת'ם ומיל: המעשה הנכון הוא המעשה שמביא למקסימום תועלת, כלומר מינימום סבל ומקסימום הנאה. נשארת השאלה תועלת למי ולאיזה טווח זמן.",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "family": "5b82f7.G3"
+  },
+  {
+   "id": "5b82f7.C8",
+   "label": "גישה כלכלית",
+   "english": "",
+   "definition": "גישה שמצדיקה שמירה על הסביבה בחשיבות הכלכלית שלה: בלי סביבה תקינה אין כסף, ובלי כסף אי אפשר לשרוד.",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "family": "5b82f7.G3"
+  },
+  {
+   "id": "56078d.C5",
+   "label": "אנתרופוצנטריות",
+   "english": "anthropocentric",
+   "definition": "רק האדם ראוי ליחס מוסרי. כל החלטה נובעת מטובת האדם, וכל השאר הם משאבים שנועדו לשרת אותו.",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "family": "56078d.G1"
+  },
+  {
+   "id": "56078d.C6",
+   "label": "ביוצנטריות",
+   "english": "biocentric",
+   "definition": "במרכז עומד היצור החי, ולכן גם לבעלי חיים יש משמעות מוסרית. דוגמה לכך היא טבעונות.",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "family": "56078d.G1"
+  },
+  {
+   "id": "56078d.C7",
+   "label": "אקוצנטריות",
+   "english": "ecocentric",
+   "definition": "מי שראוי ליחס מוסרי הוא המערכת כולה: האקולוגיה והסביבה במובן הרחב ביותר.",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "family": "56078d.G1"
+  },
+  {
+   "id": "56078d.C23",
+   "label": "הטמנת פסולת",
+   "english": "",
+   "definition": "קבורה של פסולת באדמה. לדברי המרצה הפרקטיקות הקיימות אינן יעילות, ופסולת רעילה עלולה להגיע למקורות המים.",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "family": "56078d.G4"
+  },
+  {
+   "id": "56078d.C12",
+   "label": "מיחזור",
+   "english": "recycling",
+   "definition": "שימוש בחומר של מוצר בצורה אחרת, למשל צמיגים שהופכים למגרש משחקים.",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "family": "56078d.G4"
+  },
+  {
+   "id": "56078d.C24",
+   "label": "שרפה/השמדה",
+   "english": "",
+   "definition": "דרך טיפול בפסולת שבה הפסולת נשרפת או מושמדת. בשרפה של מתכות כבדות לא יודעים מה ייפלט.",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "family": "56078d.G4"
+  },
+  {
+   "id": "56078d.C13",
+   "label": "מחדוש",
+   "english": "",
+   "definition": "לקחת משהו ישן ולחדש אותו כך שיישאר אותו אובייקט, למשל ריהוט וינטג' או בגד שתופרים עליו פאץ'.",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "family": "56078d.G4"
+  },
+  {
+   "id": "374e0d.C13",
+   "label": "פרה־היסטוריה",
+   "english": "",
+   "definition": "כל מה שקרה עד המצאת הכתב.",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "family": "374e0d.G3"
+  },
+  {
+   "id": "374e0d.C14",
+   "label": "התקופה העתיקה",
+   "english": "",
+   "definition": "התקופה שמתחילה בהמצאת הכתב ונמשכת עד נפילת האימפריה, לפי הציר של ההיסטוריה האירופית.",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "family": "374e0d.G3"
+  },
+  {
+   "id": "374e0d.C15",
+   "label": "העידן המודרני",
+   "english": "",
+   "definition": "העידן שמתחיל במהפכה התעשייתית.",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "family": "374e0d.G3"
+  },
+  {
+   "id": "a2d7d2.C9",
+   "label": "התחממות גלובלית",
+   "english": "Global warming",
+   "definition": "השם הקודם לתופעה. הוא מתאר רק את העלייה בטמפרטורה הממוצעת, ולכן לפי המרצה כבר אינו מתאר את התופעה כולה.",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "family": null
+  },
+  {
+   "id": "a2d7d2.C10",
+   "label": "אפקט החממה",
+   "english": "Greenhouse effect",
+   "definition": "אנרגיית אור מהשמש נקלטת בקרקע והופכת לחום. גזים כמו CO2 ומתאן גורמים לחום להיאגר באטמוספירה במקום לצאת החוצה.",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "family": null
+  }
+ ],
+ "notes": [
+  {
+   "id": "a2d7d2.E10",
+   "concept": "a2d7d2.C8",
+   "text": "זרמים באוקיינוס משתנים ואירופה עלולה לקפוא",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E11",
+   "concept": "a2d7d2.C8",
+   "text": "הקצנה במזג אוויר קיצוני מאז המהפכה התעשייתית",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E12",
+   "concept": "a2d7d2.C8",
+   "text": "שינוי במשטר הרוחות ובתנאי הים",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E13",
+   "concept": "a2d7d2.C11",
+   "text": "מעל ניו זילנד שכבת O3 התחילה להתפזר",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E14",
+   "concept": "a2d7d2.C11",
+   "text": "יותר קרינה נכנסת ויותר סכנה לסרטן העור",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E15",
+   "concept": "a2d7d2.C11",
+   "text": "גזים בדאודורנטים ובמקררים נאסרו לשימוש",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E16",
+   "concept": "a2d7d2.C13",
+   "text": "מועמד רוצה להפוך את האמזונס לאזור תעשייה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E17",
+   "concept": "a2d7d2.C13",
+   "text": "כורתים עצים מרכס כדי לבנות שכונה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E18",
+   "concept": "a2d7d2.C13",
+   "text": "עצים שקלטו CO2 ופלטו חמצן נעלמים",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E19",
+   "concept": "a2d7d2.C14",
+   "text": "עשרות אלפי מינים נעלמים מדי שנה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E20",
+   "concept": "a2d7d2.C14",
+   "text": "הפנדה ניצלה כי היא חמודה, הנחשים לא",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E21",
+   "concept": "a2d7d2.C14",
+   "text": "פילים בסרי לנקה נאבקים באדם על שטח מחיה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E22",
+   "concept": "a2d7d2.C7",
+   "text": "נחש שהגיע באונייה חיסל את הציפורים בגואם",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E23",
+   "concept": "a2d7d2.C7",
+   "text": "חיפושית שכיסתה את מטעי התמרים בערבה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.E24",
+   "concept": "a2d7d2.C7",
+   "text": "סרטן שנכנס לנחלי הגליל המערבי",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": false
+  },
+  {
+   "id": "5b82f7.E15",
+   "concept": "5b82f7.C6",
+   "text": "מחזירים מים לנחל כי לקחנו ממנו ופגענו בו",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": false
+  },
+  {
+   "id": "5b82f7.E18",
+   "concept": "5b82f7.C7",
+   "text": "המבחן: הכי מעט סבל והכי הרבה הנאה",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": false
+  },
+  {
+   "id": "5b82f7.E19",
+   "concept": "5b82f7.C7",
+   "text": "נהנים עכשיו ומשלמים על זה בעתיד",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": false
+  },
+  {
+   "id": "5b82f7.E20",
+   "concept": "5b82f7.C8",
+   "text": "בלי סביבה תקינה אין כסף, ואי אפשר לשרוד",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": false
+  },
+  {
+   "id": "5b82f7.E21",
+   "concept": "5b82f7.C8",
+   "text": "מטיילים ישלמו יותר כשיש 12 נשרים ולא שלושה",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": false
+  },
+  {
+   "id": "5b82f7.E22",
+   "concept": "5b82f7.C8",
+   "text": "משקמים נחל כי הוא מושך תיירות ומכניס כסף",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": false
+  },
+  {
+   "id": "56078d.E1",
+   "concept": "56078d.C5",
+   "text": "מתעסקים בכינרת כי היא מקור מי השתייה שלנו",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E2",
+   "concept": "56078d.C5",
+   "text": "כל המשאבים בעולם נועדו לשרת את האדם",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E3",
+   "concept": "56078d.C5",
+   "text": "ים המלח חשוב לנו בעיקר בגלל התיירות והכלכלה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E4",
+   "concept": "56078d.C6",
+   "text": "לא אוכלים מן החי כדי לא לפגוע בבעלי חיים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E5",
+   "concept": "56078d.C6",
+   "text": "הכינרת מתייבשת, והדגים והציפורים נפגעים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E6",
+   "concept": "56078d.C6",
+   "text": "מתנגדים לכביש כי צבאים נדרסים כשהם חוצים אותו",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E7",
+   "concept": "56078d.C7",
+   "text": "התייבשות פוגעת במחזור המים ובכמות הגשמים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E8",
+   "concept": "56078d.C7",
+   "text": "כולנו נפגעים: האדם, החיות והקרקע",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E9",
+   "concept": "56078d.C7",
+   "text": "לשמור על ביצה כי המערכת כולה תלויה בה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E20",
+   "concept": "56078d.C12",
+   "text": "צמיגים ישנים הופכים למשטח של מגרש משחקים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E21",
+   "concept": "56078d.C12",
+   "text": "בקבוקי פלסטיק נטחנים לחומר גלם חדש",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "56078d.E25",
+   "concept": "56078d.C24",
+   "text": "שורפים מתכות כבדות ולא יודעים מה נפלט",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": false
+  },
+  {
+   "id": "374e0d.E13",
+   "concept": "374e0d.C13",
+   "text": "כל מה שקרה עד שהומצא הכתב",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": false
+  },
+  {
+   "id": "374e0d.E14",
+   "concept": "374e0d.C13",
+   "text": "ציורי מערות של אנשים שעוד לא כתבו",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": false
+  },
+  {
+   "id": "374e0d.E15",
+   "concept": "374e0d.C14",
+   "text": "מהמצאת הכתב ועד נפילת האימפריה",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": false
+  },
+  {
+   "id": "374e0d.E16",
+   "concept": "374e0d.C15",
+   "text": "התקופה שמתחילה במהפכה התעשייתית",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": false
+  },
+  {
+   "id": "a2d7d2.N12",
+   "concept": "a2d7d2.C8",
+   "text": "בטקסס סופת שלג קפואה שלא נראתה מעולם",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N13",
+   "concept": "a2d7d2.C8",
+   "text": "המונסון מגיע להודו באיחור של חודש",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N14",
+   "concept": "a2d7d2.C8",
+   "text": "גשם של חודשים יורד בתוך יומיים",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N15",
+   "concept": "a2d7d2.C8",
+   "text": "רוחות הסתיו נושבות מכיוון אחר מבעבר",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N16",
+   "concept": "a2d7d2.C8",
+   "text": "בצורת באפריקה ושיטפונות באירופה יחד",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N17",
+   "concept": "a2d7d2.C11",
+   "text": "לוויין מראה שכבה דלילה מעל הקוטב הדרומי",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N18",
+   "concept": "a2d7d2.C11",
+   "text": "פרוטוקול מונטריאול אוסר על גזי CFC",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N19",
+   "concept": "a2d7d2.C11",
+   "text": "רופאת עור מזהירה מקרינת UV מוגברת",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N20",
+   "concept": "a2d7d2.C11",
+   "text": "על פחית הספריי כתוב: ללא פריאון",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N21",
+   "concept": "a2d7d2.C11",
+   "text": "אחוזי מלנומה גבוהים בדרום אוסטרליה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N22",
+   "concept": "a2d7d2.C11",
+   "text": "קרינה מוגברת פוגעת בעיני כבשים בצ'ילה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N23",
+   "concept": "a2d7d2.C13",
+   "text": "עשן עולה מהג'ונגל, מפנים מקום לסויה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N24",
+   "concept": "a2d7d2.C13",
+   "text": "משאיות עמוסות בולי עץ יוצאות מבורנאו",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N25",
+   "concept": "a2d7d2.C13",
+   "text": "גבעה ירוקה הפכה לקרחת של גדמים",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N26",
+   "concept": "a2d7d2.C13",
+   "text": "שורפים את הג'ונגל כדי לשתול דקלי שמן",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N27",
+   "concept": "a2d7d2.C13",
+   "text": "מסורים חשמליים כורתים עצים לטובת כביש",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N28",
+   "concept": "a2d7d2.C13",
+   "text": "שריפת העצים בברזיל פולטת טונות של CO2",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N29",
+   "concept": "a2d7d2.C14",
+   "text": "הקרנף הלבן הצפוני האחרון מת בקניה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N30",
+   "concept": "a2d7d2.C14",
+   "text": "במוזיאון פוחלץ של ציפור שכבר איננה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N31",
+   "concept": "a2d7d2.C14",
+   "text": "הצפרדע הזהובה לא נצפתה מאז 1989",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N32",
+   "concept": "a2d7d2.C14",
+   "text": "חיות נעלמות פי מאה מהר מהקצב הטבעי",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N33",
+   "concept": "a2d7d2.C14",
+   "text": "דבורי בר נעלמות מהשדות אחת אחרי השנייה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N34",
+   "concept": "a2d7d2.C14",
+   "text": "הנמר הטסמני האחרון מת בגן חיות ב־1936",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N35",
+   "concept": "a2d7d2.C7",
+   "text": "ארנבים שהובאו לאוסטרליה אכלו את כל העשב",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N36",
+   "concept": "a2d7d2.C7",
+   "text": "קרפדת הקנים מתפשטת ואין מי שיטרוף אותה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N37",
+   "concept": "a2d7d2.C7",
+   "text": "השיטה הכחלחלה משתלטת על חולות ניצנים",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N38",
+   "concept": "a2d7d2.C7",
+   "text": "דג אריה מתפשט בים התיכון בלי טורפים",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N39",
+   "concept": "a2d7d2.C7",
+   "text": "תוכי הדררה דוחק עופות מקומיים מהקינים",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N40",
+   "concept": "a2d7d2.C7",
+   "text": "יקינטון מים מכסה את האגם וחונק אותו",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N61",
+   "concept": "5b82f7.C6",
+   "text": "גם אם הסכר יציל אלפים, לא מפנים את הכפר",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N62",
+   "concept": "5b82f7.C6",
+   "text": "לכל ילד מגיעים אוויר נקי ומים, נקודה",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N63",
+   "concept": "5b82f7.C6",
+   "text": "אי אפשר לקנות בכסף את זכותו של אדם לבית",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N64",
+   "concept": "5b82f7.C6",
+   "text": "מים הם זכות אדם, לא סחורה למכירה",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N65",
+   "concept": "5b82f7.C6",
+   "text": "לא מקריבים שבט אחד בשם טובת הרוב",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N66",
+   "concept": "5b82f7.C6",
+   "text": "מפעל רווחי לא יפגע בבריאות השכנים",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N67",
+   "concept": "5b82f7.C7",
+   "text": "הסכר פוגע בכפר אחד ומיטיב עם מיליון",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N68",
+   "concept": "5b82f7.C7",
+   "text": "שוקלים כמה ייהנו מהפארק וכמה יסבלו מרעש",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N69",
+   "concept": "5b82f7.C7",
+   "text": "בוחרים במה שמשמח הכי הרבה אנשים",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N70",
+   "concept": "5b82f7.C7",
+   "text": "סבל של מעטים שווה הנאה של רבים",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N71",
+   "concept": "5b82f7.C7",
+   "text": "ההנאה שלנו היום מול הסבל של הנכדים",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N72",
+   "concept": "5b82f7.C7",
+   "text": "טבלה: בצד אחד הנאה, בצד שני סבל",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N73",
+   "concept": "5b82f7.C8",
+   "text": "שונית אלמוגים שווה מיליארד דולר בתיירות",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N74",
+   "concept": "5b82f7.C8",
+   "text": "בלי דגים בים, הדייגים יפשטו רגל",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N75",
+   "concept": "5b82f7.C8",
+   "text": "הביצה מטהרת מים וחוסכת מתקן של מיליונים",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N76",
+   "concept": "5b82f7.C8",
+   "text": "יער שנשמר מוכר זיכויי פחמן ומרוויח",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N77",
+   "concept": "5b82f7.C8",
+   "text": "צפייה בלוויתנים מכניסה יותר מציד שלהם",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "5b82f7.N78",
+   "concept": "5b82f7.C8",
+   "text": "קרקע שנשחקה לא תניב יבול ולא הכנסה",
+   "lesson": "5b82f701c6014d94951936d049462a71",
+   "scene": true
+  },
+  {
+   "id": "56078d.N103",
+   "concept": "56078d.C5",
+   "text": "שומרים על הדבורים כי בלעדיהן לא נאכל",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N104",
+   "concept": "56078d.C5",
+   "text": "הנחל שווה שימור רק אם נוכל לטייל בו",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N105",
+   "concept": "56078d.C5",
+   "text": "החיות שם בשבילנו, לאוכל ולבגדים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N106",
+   "concept": "56078d.C5",
+   "text": "מגינים על השונית כי ממנה תרופות לאנשים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N107",
+   "concept": "56078d.C5",
+   "text": "הנהר קיים כדי להשקות את השדות שלנו",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N108",
+   "concept": "56078d.C5",
+   "text": "כורתים את החורשה כי צריך דירות לאנשים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N109",
+   "concept": "56078d.C6",
+   "text": "מבקשים לא להרעיל את החולדות במחסן",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N110",
+   "concept": "56078d.C6",
+   "text": "מעבר מתחת לכביש כדי שקיפודים יחצו בשלום",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N111",
+   "concept": "56078d.C6",
+   "text": "מוחה נגד ניסויים על קופים במעבדה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N112",
+   "concept": "56078d.C6",
+   "text": "גם לפרה יש רגשות, לכן אני לא אוכל בשר",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N113",
+   "concept": "56078d.C6",
+   "text": "עוצרים את הדחפור כי ציפור דוגרת בקן",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N114",
+   "concept": "56078d.C6",
+   "text": "מחלצים צב שנתקע ברשת דיג",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N115",
+   "concept": "56078d.C7",
+   "text": "בלי הזאבים, הנהר בילוסטון שינה מסלול",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N116",
+   "concept": "56078d.C7",
+   "text": "האדם הוא רק חוט אחד ברשת החיים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N117",
+   "concept": "56078d.C7",
+   "text": "הכריתה תשנה את הגשם והקרקע באזור כולו",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N118",
+   "concept": "56078d.C7",
+   "text": "שומרים על הדיונה כי היא חלק מהמערכת",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N119",
+   "concept": "56078d.C7",
+   "text": "הר, נהר וקרקע ראויים להגנה בפני עצמם",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N120",
+   "concept": "56078d.C7",
+   "text": "הים, העננים והעצים נושמים יחד",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N133",
+   "concept": "56078d.C23",
+   "text": "נוזל שחור מחלחל מתחתית הר הזבל",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N134",
+   "concept": "56078d.C23",
+   "text": "באתר דודאים מכסים את הזבל בשכבת חול",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N135",
+   "concept": "56078d.C23",
+   "text": "גז מתאן מבעבע מתחת לאשפה הקבורה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N136",
+   "concept": "56078d.C23",
+   "text": "בולדוזר דוחס שקיות זבל ומכסה אותן באדמה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N137",
+   "concept": "56078d.C23",
+   "text": "בבאר נמצאו מתכות כבדות מהזבל הקבור",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N138",
+   "concept": "56078d.C23",
+   "text": "ממלאים מחצבה ישנה בשקיות אשפה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N139",
+   "concept": "56078d.C12",
+   "text": "קרטונים נכתשים לעיסה והופכים למחברות",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N140",
+   "concept": "56078d.C12",
+   "text": "בגדים קרועים נגרסים למילוי לפופים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N141",
+   "concept": "56078d.C12",
+   "text": "זכוכית שבורה מותכת ליצירת אריחים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N142",
+   "concept": "56078d.C12",
+   "text": "בקבוקי פט נטווים לסיבים של פליז",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N143",
+   "concept": "56078d.C12",
+   "text": "קופסאות שימורים מותכות למוטות ברזל",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N144",
+   "concept": "56078d.C12",
+   "text": "סוליות נעליים נטחנות לריצוף מסלול ריצה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N145",
+   "concept": "56078d.C24",
+   "text": "אשפה בוערת בתנור ענק בפאתי העיר",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N146",
+   "concept": "56078d.C24",
+   "text": "אפר נשאר בתחתית התנור אחרי האשפה",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N147",
+   "concept": "56078d.C24",
+   "text": "מזרקים מבית חולים נזרקים ללהבות",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N148",
+   "concept": "56078d.C24",
+   "text": "גשם של אפר אחרי שהזבל עלה בלהבות",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N149",
+   "concept": "56078d.C24",
+   "text": "מתקן מעלה את הזבל באש ומפיק חשמל",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N150",
+   "concept": "56078d.C24",
+   "text": "שכנים רואים להבות בוקעות ממתקן הזבל",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N151",
+   "concept": "56078d.C13",
+   "text": "סנדלר מחליף סוליה לנעליים בנות עשרים",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N152",
+   "concept": "56078d.C13",
+   "text": "כיסא עץ ישן מקבל צבע טרי ונמכר בשוק",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N153",
+   "concept": "56078d.C13",
+   "text": "תופרת מטליאה ברכיים של ג'ינס קרוע",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N154",
+   "concept": "56078d.C13",
+   "text": "מחליפים מסך לטלפון במקום לקנות אחר",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N155",
+   "concept": "56078d.C13",
+   "text": "מזוודה ישנה מקבלת מדבקות וידיות טריות",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "56078d.N156",
+   "concept": "56078d.C13",
+   "text": "מנורת שולחן מהשישים מקבלת כבל ואהיל",
+   "lesson": "56078df6b06e48528d6c6c6f5e63969e",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N193",
+   "concept": "374e0d.C13",
+   "text": "ציידים צדים ממותה בחניתות אבן",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N194",
+   "concept": "374e0d.C13",
+   "text": "שבט מסמן אש במערה, בלי שום אות כתובה",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N195",
+   "concept": "374e0d.C13",
+   "text": "שלד אדם קדום ליד כלי צור, ללא כתובת",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N196",
+   "concept": "374e0d.C13",
+   "text": "סיפורים עוברים רק בעל-פה סביב המדורה",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N197",
+   "concept": "374e0d.C13",
+   "text": "חרוזי עצם במערה, אלפי שנים לפני אלף-בית",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N198",
+   "concept": "374e0d.C13",
+   "text": "טביעות כף יד אדומות על קיר מערה",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N199",
+   "concept": "374e0d.C14",
+   "text": "סופר מצרי רושם מסים על פפירוס",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N200",
+   "concept": "374e0d.C14",
+   "text": "חוקי חמורבי חקוקים על אסטלה",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N201",
+   "concept": "374e0d.C14",
+   "text": "פילוסוף יווני כותב מגילה באתונה",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N202",
+   "concept": "374e0d.C14",
+   "text": "לגיונות רומא כובשים ומשאירים כתובות",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N203",
+   "concept": "374e0d.C14",
+   "text": "רומא נופלת והפרק הזה נסגר",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N204",
+   "concept": "374e0d.C14",
+   "text": "מטבע עם שם הקיסר באותיות לטיניות",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N205",
+   "concept": "374e0d.C15",
+   "text": "רכבת מקשרת לראשונה בין ערים רחוקות",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N206",
+   "concept": "374e0d.C15",
+   "text": "מחתימה כרטיס בשעון הנוכחות במפעל",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N207",
+   "concept": "374e0d.C15",
+   "text": "מכוניות, חשמל ומטוסים בתוך מאה שנה",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N208",
+   "concept": "374e0d.C15",
+   "text": "מאז הקיטור, העולם רץ על פחם ונפט",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N209",
+   "concept": "374e0d.C15",
+   "text": "כיום רוב האנשים גרים בערים, לא בכפרים",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "374e0d.N210",
+   "concept": "374e0d.C15",
+   "text": "מאז בתי החרושת, אנחנו בפרק אחד ארוך",
+   "lesson": "374e0d0c7fc549f3bc9dd6ade089e59b",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N223",
+   "concept": "a2d7d2.C9",
+   "text": "מדען ב-1985 מודד עלייה במדחום העולמי",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N224",
+   "concept": "a2d7d2.C9",
+   "text": "דוח: הממוצע העולמי יעלה בשתי מעלות",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N225",
+   "concept": "a2d7d2.C9",
+   "text": "בכנס של 1995 דיברו רק על מספר המעלות",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N226",
+   "concept": "a2d7d2.C9",
+   "text": "גרף אחד: קו טמפרטורה שמטפס בהתמדה",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N227",
+   "concept": "a2d7d2.C10",
+   "text": "בתוך מכונית סגורה בשמש נהיה לוהט",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N228",
+   "concept": "a2d7d2.C10",
+   "text": "פחמן דו-חמצני כולא את הקרינה ליד הקרקע",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N229",
+   "concept": "a2d7d2.C10",
+   "text": "קרני שמש נבלעות באספלט וכלואות באוויר",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N230",
+   "concept": "a2d7d2.C10",
+   "text": "ענן מתאן מעל רפת מונע מהאנרגיה לצאת",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N231",
+   "concept": "a2d7d2.C10",
+   "text": "בלי גזים כאלה, כדור הארץ היה קפוא",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  },
+  {
+   "id": "a2d7d2.N232",
+   "concept": "a2d7d2.C10",
+   "text": "נוגה עטופה בגזים ולוהטת יותר ממרקורי",
+   "lesson": "a2d7d2831aec4b339ce63a2bd9953722",
+   "scene": true
+  }
+ ],
+ "sets": [
+  {
+   "id": "family1",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C8",
+    "a2d7d2.C11",
+    "a2d7d2.C13"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E12"
+   ]
+  },
+  {
+   "id": "family2",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C8",
+    "a2d7d2.C11",
+    "a2d7d2.C14"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E12",
+    "a2d7d2.E19"
+   ]
+  },
+  {
+   "id": "family3",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C8",
+    "a2d7d2.C11",
+    "a2d7d2.C7"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E12"
+   ]
+  },
+  {
+   "id": "family4",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C8",
+    "a2d7d2.C13",
+    "a2d7d2.C14"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E12",
+    "a2d7d2.E19"
+   ]
+  },
+  {
+   "id": "family5",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C8",
+    "a2d7d2.C13",
+    "a2d7d2.C7"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E12"
+   ]
+  },
+  {
+   "id": "family6",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C8",
+    "a2d7d2.C14",
+    "a2d7d2.C7"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E12",
+    "a2d7d2.E19"
+   ]
+  },
+  {
+   "id": "family7",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C11",
+    "a2d7d2.C13",
+    "a2d7d2.C14"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E19"
+   ]
+  },
+  {
+   "id": "family8",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C11",
+    "a2d7d2.C13",
+    "a2d7d2.C7"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": []
+  },
+  {
+   "id": "family9",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C11",
+    "a2d7d2.C14",
+    "a2d7d2.C7"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E19"
+   ]
+  },
+  {
+   "id": "family10",
+   "kind": "family",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C13",
+    "a2d7d2.C14",
+    "a2d7d2.C7"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E19"
+   ]
+  },
+  {
+   "id": "family11",
+   "kind": "family",
+   "name": "גישות לדילמות סביבתיות",
+   "group": "5b82f7.G3",
+   "drawers": [
+    "5b82f7.C6",
+    "5b82f7.C7",
+    "5b82f7.C8"
+   ],
+   "lessons": [
+    "5b82f701c6014d94951936d049462a71"
+   ],
+   "skip": []
+  },
+  {
+   "id": "family12",
+   "kind": "family",
+   "name": "שלוש גישות לשאלה מי ראוי ליחס מוסרי",
+   "group": "56078d.G1",
+   "drawers": [
+    "56078d.C5",
+    "56078d.C6",
+    "56078d.C7"
+   ],
+   "lessons": [
+    "56078df6b06e48528d6c6c6f5e63969e"
+   ],
+   "skip": []
+  },
+  {
+   "id": "family13",
+   "kind": "family",
+   "name": "דרכי טיפול בפסולת",
+   "group": "56078d.G4",
+   "drawers": [
+    "56078d.C23",
+    "56078d.C12",
+    "56078d.C24"
+   ],
+   "lessons": [
+    "56078df6b06e48528d6c6c6f5e63969e"
+   ],
+   "skip": []
+  },
+  {
+   "id": "family14",
+   "kind": "family",
+   "name": "דרכי טיפול בפסולת",
+   "group": "56078d.G4",
+   "drawers": [
+    "56078d.C23",
+    "56078d.C12",
+    "56078d.C13"
+   ],
+   "lessons": [
+    "56078df6b06e48528d6c6c6f5e63969e"
+   ],
+   "skip": []
+  },
+  {
+   "id": "family15",
+   "kind": "family",
+   "name": "דרכי טיפול בפסולת",
+   "group": "56078d.G4",
+   "drawers": [
+    "56078d.C23",
+    "56078d.C24",
+    "56078d.C13"
+   ],
+   "lessons": [
+    "56078df6b06e48528d6c6c6f5e63969e"
+   ],
+   "skip": []
+  },
+  {
+   "id": "family16",
+   "kind": "family",
+   "name": "דרכי טיפול בפסולת",
+   "group": "56078d.G4",
+   "drawers": [
+    "56078d.C12",
+    "56078d.C24",
+    "56078d.C13"
+   ],
+   "lessons": [
+    "56078df6b06e48528d6c6c6f5e63969e"
+   ],
+   "skip": []
+  },
+  {
+   "id": "family17",
+   "kind": "family",
+   "name": "תקופות ההיסטוריה (ציר אירופי)",
+   "group": "374e0d.G3",
+   "drawers": [
+    "374e0d.C13",
+    "374e0d.C14",
+    "374e0d.C15"
+   ],
+   "lessons": [
+    "374e0d0c7fc549f3bc9dd6ade089e59b"
+   ],
+   "skip": [
+    "374e0d.E16"
+   ]
+  },
+  {
+   "id": "pair18",
+   "kind": "pair",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C8",
+    "a2d7d2.C9",
+    "a2d7d2.C11"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.E12"
+   ],
+   "tell": "התחממות מתארת רק את הממוצע. שינוי אקלים כולל גם זרמים, רוחות ואזורים שקופאים."
+  },
+  {
+   "id": "pair19",
+   "kind": "pair",
+   "name": "נושאים סביבתיים מרכזיים",
+   "group": "a2d7d2.G2",
+   "drawers": [
+    "a2d7d2.C10",
+    "a2d7d2.C11",
+    "a2d7d2.C8"
+   ],
+   "lessons": [
+    "a2d7d2831aec4b339ce63a2bd9953722"
+   ],
+   "skip": [
+    "a2d7d2.N18",
+    "a2d7d2.E12"
+   ],
+   "tell": "באפקט החממה חום נכלא בגלל גזים. בחור באוזון שכבת O3 מתפזרת ונכנסת יותר קרינה."
+  }
+ ],
+ "contrasts": [
+  {
+   "a": "a2d7d2.C8",
+   "b": "a2d7d2.C9",
+   "tell": "התחממות מתארת רק את הממוצע. שינוי אקלים כולל גם זרמים, רוחות ואזורים שקופאים."
+  },
+  {
+   "a": "a2d7d2.C10",
+   "b": "a2d7d2.C11",
+   "tell": "באפקט החממה חום נכלא בגלל גזים. בחור באוזון שכבת O3 מתפזרת ונכנסת יותר קרינה."
+  },
+  {
+   "a": "a2d7d2.C13",
+   "b": "a2d7d2.C14",
+   "tell": "בירוא עוסק באובדן העצים ובפליטות. הכחדה עוסקת בקצב היעלמות המינים, אף שבירוא פוגע בבתי גידול."
+  },
+  {
+   "a": "a2d7d2.C7",
+   "b": "a2d7d2.C14",
+   "tell": "מין פולש הוא גורם, מין זר בלי טורפים. הכחדה היא תוצאה, היעלמות של מינים."
+  },
+  {
+   "a": "5b82f7.C6",
+   "b": "5b82f7.C7",
+   "tell": "הגישה הערכית-מוסרית לא מתירה לפגוע בזכויות בסיס, גם כשיש רווח. התועלתנות שוקלת את סך התועלת."
+  },
+  {
+   "a": "5b82f7.C7",
+   "b": "5b82f7.C8",
+   "tell": "התועלתנות שוקלת הנאה וסבל באופן כללי. הגישה הכלכלית מתמקדת בתועלת הכלכלית ובכסף."
+  },
+  {
+   "a": "56078d.C5",
+   "b": "56078d.C6",
+   "tell": "האם רק האדם נכנס לשיקול, או גם בעלי החיים."
+  },
+  {
+   "a": "56078d.C6",
+   "b": "56078d.C7",
+   "tell": "יצורים חיים בודדים, לעומת המערכת כולה (קרקע, מחזור מים, אקלים)."
+  },
+  {
+   "a": "56078d.C5",
+   "b": "56078d.C7",
+   "tell": "משאב לאדם, לעומת המערכת כולה שבה גם האדם הוא רק חלק."
+  },
+  {
+   "a": "56078d.C12",
+   "b": "56078d.C13",
+   "tell": "מיחזור משתמש בחומר בצורה אחרת. מחדוש משאיר את אותו אובייקט."
+  },
+  {
+   "a": "374e0d.C13",
+   "b": "374e0d.C14",
+   "tell": "לפני המצאת הכתב, מול מהמצאת הכתב ואילך"
+  }
+ ]
+}

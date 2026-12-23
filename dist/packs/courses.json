@@ -1,0 +1,36 @@
+{
+ "courses": [
+  {
+   "slug": "devpsych",
+   "name": "פסיכולוגיה התפתחותית א'- יסודות בפסיכולוגיה התפתחותית",
+   "games": [
+    "roguelite",
+    "shooter"
+   ]
+  },
+  {
+   "slug": "nature",
+   "name": "בחזרה לטבע - חברה, סביבה ואהבה",
+   "games": [
+    "roguelite",
+    "shooter"
+   ]
+  },
+  {
+   "slug": "qual",
+   "name": "מבוא לשיטות מחקר איכותניות + תרגיל",
+   "games": [
+    "roguelite",
+    "shooter"
+   ]
+  },
+  {
+   "slug": "tech",
+   "name": "טכנולוגיה, מוח ועתיד האנושות",
+   "games": [
+    "roguelite",
+    "shooter"
+   ]
+  }
+ ]
+}

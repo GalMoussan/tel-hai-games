@@ -1,0 +1,554 @@
+{
+ "course": {
+  "slug": "qual",
+  "name": "מבוא לשיטות מחקר איכותניות + תרגיל",
+  "id": "fbc0a4d702e54d2ba9c1d130706d1450"
+ },
+ "lessons": [
+  {
+   "id": "ecbd615269c544feb4862926b7af56f0",
+   "title": "שיעור 1",
+   "date": "2026-10-21"
+  },
+  {
+   "id": "6b1e6a84e867432297345096973f3f3c",
+   "title": "תרגול 1",
+   "date": "2026-10-25"
+  },
+  {
+   "id": "96926c4d6b6c46ddbcb0c1b98edb5a16",
+   "title": "שיעור 2",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "e7c16c471fad4231b7bd0168f1374b0c",
+   "title": "תרגול 2",
+   "date": "2026-11-08"
+  },
+  {
+   "id": "a2fbc6219cd54167aedc8e1e68beae82",
+   "title": "שיעור 4",
+   "date": "2026-11-11"
+  },
+  {
+   "id": "8744e842d18a417aa5f7f92534d7f8b3",
+   "title": "שיעור 5",
+   "date": "2026-11-18"
+  },
+  {
+   "id": "75bbf566490b4e37bcab17515ea3003c",
+   "title": "תרגול 3",
+   "date": "2026-11-22"
+  },
+  {
+   "id": "4d218fbab76a4c26b0c70a9e45871844",
+   "title": "שיעור 6",
+   "date": "2026-11-25"
+  },
+  {
+   "id": "1c6ee45a9b32411abf51083ca4c2258d",
+   "title": "שיעור 7",
+   "date": "2026-12-02"
+  }
+ ],
+ "concepts": {
+  "ecbd61.C10": {
+   "label": "מחקר כמותי",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C11": {
+   "label": "מחקר איכותני",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C8": {
+   "label": "גישה פוזיטיביסטית",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C9": {
+   "label": "גישה פרשנית",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C12": {
+   "label": "רמת מאקרו",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C14": {
+   "label": "רמת מזו",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C13": {
+   "label": "רמת מיקרו",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C2": {
+   "label": "השערה",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C1": {
+   "label": "תיאוריה",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C6": {
+   "label": "מהפכה פרדיגמטית",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C3": {
+   "label": "עיקרון ההפרכה",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C7": {
+   "label": "מצב קדם-פרדיגמטי",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "ecbd61.C5": {
+   "label": "פרדיגמה",
+   "lesson": "ecbd615269c544feb4862926b7af56f0"
+  },
+  "6b1e6a.C3": {
+   "label": "מחקר מתאמי (קורלציה)",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C4": {
+   "label": "מחקר ניסויי",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C12": {
+   "label": "סקר",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C11": {
+   "label": "שאלון",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C14": {
+   "label": "ריאיון",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C15": {
+   "label": "תצפית",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C16": {
+   "label": "ניתוח מסמכים",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C2": {
+   "label": "גישה איכותנית",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C22": {
+   "label": "כתבה בעיתונות",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C21": {
+   "label": "מאמר בכתב עת שפיט",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C18": {
+   "label": "גילוי נאות",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C20": {
+   "label": "נאמנות בין שופטים",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "96926c.C13": {
+   "label": "אינדוקציה",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C12": {
+   "label": "דדוקציה",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C15": {
+   "label": "הכללה רעיונית",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C14": {
+   "label": "הכללה סטטיסטית",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C9": {
+   "label": "השאלה האונטולוגית",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C10": {
+   "label": "השאלה האפיסטמולוגית",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C18": {
+   "label": "הקשר (קונטקסט)",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C17": {
+   "label": "בידוד משתנים",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "96926c.C21": {
+   "label": "תיאוריה מעוגנת בשדה",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "e7c16c.C18": {
+   "label": "ממצאים",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C19": {
+   "label": "דיון",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C5": {
+   "label": "ניתוח תוכן",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C6": {
+   "label": "ניתוח סטטיסטי",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C13": {
+   "label": "סקירת ספרות",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "6b1e6a.C10": {
+   "label": "שיטה משולבת",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "a2fbc6.C5": {
+   "label": "שאלת איך/למה",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C7": {
+   "label": "שאלת קשר/השפעה",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C4": {
+   "label": "שאלה אינפורמטיבית",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C9": {
+   "label": "אמיק",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C8": {
+   "label": "אתיק",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C10": {
+   "label": "שאלה מסדר ראשון",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C11": {
+   "label": "שאלה מסדר שני",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C22": {
+   "label": "מסמכים קיימים",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C20": {
+   "label": "ראיונות",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C17": {
+   "label": "נגישות השדה",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C15": {
+   "label": "שדה המחקר (איפה)",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C18": {
+   "label": "הקול השולי",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "a2fbc6.C14": {
+   "label": "את מי חוקרים",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "6b1e6a.C23": {
+   "label": "מחקר אתנוגרפי",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "8744e8.C15": {
+   "label": "מחקר נרטיבי",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C10": {
+   "label": "שלב סביל",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C11": {
+   "label": "שלב פעיל",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C21": {
+   "label": "פלשבקים",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C20": {
+   "label": "רצף כרונולוגי",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C24": {
+   "label": "הזקן החולה",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C25": {
+   "label": "הזקן המנותק",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C23": {
+   "label": "מומחה לפנאי",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C22": {
+   "label": "הזקן היועץ",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C7": {
+   "label": "רישום שדה",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "96926c.C19": {
+   "label": "תיאור גדוש",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "8744e8.C13": {
+   "label": "טריאנגולציה",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C6": {
+   "label": "תצפית משתתפת",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C8": {
+   "label": "הזרה",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "8744e8.C9": {
+   "label": "מעורבות מול ריחוק",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "75bbf5.C13": {
+   "label": "תפיסה",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C14": {
+   "label": "חוויה",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C10": {
+   "label": "מילת השאלה 'כיצד'",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C11": {
+   "label": "מילת השאלה 'מדוע'",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C9": {
+   "label": "שאלה חד-ערכית (האם)",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C8": {
+   "label": "שאלת מחקר פתוחה",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C19": {
+   "label": "אוכלוסיית מחקר",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "e7c16c.C8": {
+   "label": "מדגם",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "75bbf5.C5": {
+   "label": "חקר המוכר",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C6": {
+   "label": "חקר האחר",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C16": {
+   "label": "מטרת מחקר",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C18": {
+   "label": "מונח אקדמי מדויק",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C4": {
+   "label": "היתכנות",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "4d218f.C6": {
+   "label": "מחקר ביוגרפי",
+   "lesson": "4d218fbab76a4c26b0c70a9e45871844"
+  },
+  "4d218f.C8": {
+   "label": "חקר מקרה פנימי",
+   "lesson": "4d218fbab76a4c26b0c70a9e45871844"
+  },
+  "4d218f.C9": {
+   "label": "חקר מקרה אינסטרומנטלי",
+   "lesson": "4d218fbab76a4c26b0c70a9e45871844"
+  },
+  "4d218f.C10": {
+   "label": "חקר מקרה קולקטיבי",
+   "lesson": "4d218fbab76a4c26b0c70a9e45871844"
+  },
+  "4d218f.C16": {
+   "label": "מחקר פרשני",
+   "lesson": "4d218fbab76a4c26b0c70a9e45871844"
+  },
+  "4d218f.C14": {
+   "label": "מחקר פעולה",
+   "lesson": "4d218fbab76a4c26b0c70a9e45871844"
+  },
+  "a2fbc6.C19": {
+   "label": "חקר מקרה",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "1c6ee4.C9": {
+   "label": "תצפית גלויה",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C10": {
+   "label": "תצפית סמויה",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C12": {
+   "label": "תצפית מובנית",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C13": {
+   "label": "מובנית למחצה",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C14": {
+   "label": "תצפית פתוחה",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C6": {
+   "label": "תצפית מאוזנת",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C7": {
+   "label": "משתתף פעיל",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C5": {
+   "label": "משתתף פסיבי",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C4": {
+   "label": "צופה חיצוני",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C8": {
+   "label": "משתתף טוטאלי",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C15": {
+   "label": "סביבה טבעית",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "1c6ee4.C16": {
+   "label": "סביבה מלאכותית",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "6b1e6a.C13": {
+   "label": "נתונים סטטיסטיים ודוחות",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C17": {
+   "label": "החוקר ככלי מחקר",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "6b1e6a.C9": {
+   "label": "מתודולוגיה",
+   "lesson": "6b1e6a84e867432297345096973f3f3c"
+  },
+  "e7c16c.C12": {
+   "label": "תקציר",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C24": {
+   "label": "מבוא",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C15": {
+   "label": "שיטת המחקר",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C20": {
+   "label": "ביבליוגרפיה",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "e7c16c.C17": {
+   "label": "ניתוח תמטי",
+   "lesson": "e7c16c471fad4231b7bd0168f1374b0c"
+  },
+  "a2fbc6.C16": {
+   "label": "כמה נחקרים",
+   "lesson": "a2fbc6219cd54167aedc8e1e68beae82"
+  },
+  "8744e8.C12": {
+   "label": "פרידה מהשדה",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "75bbf5.C2": {
+   "label": "עניין אישי",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C3": {
+   "label": "רלוונטיות",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C15": {
+   "label": "פרשנות",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C21": {
+   "label": "אופן הדגימה",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C22": {
+   "label": "ריאיון חצי מובנה",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "75bbf5.C12": {
+   "label": "פועל השאלה",
+   "lesson": "75bbf566490b4e37bcab17515ea3003c"
+  },
+  "1c6ee4.C3": {
+   "label": "חקר מסמכים",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  },
+  "96926c.C25": {
+   "label": "שאלה פתוחה",
+   "lesson": "96926c4d6b6c46ddbcb0c1b98edb5a16"
+  },
+  "8744e8.C3": {
+   "label": "אנתרופולוגיה בבית",
+   "lesson": "8744e842d18a417aa5f7f92534d7f8b3"
+  },
+  "1c6ee4.C21": {
+   "label": "התרגלות השדה",
+   "lesson": "1c6ee45a9b32411abf51083ca4c2258d"
+  }
+ },
+ "games": [
+  {
+   "id": "roguelite",
+   "name": "יומן שדה",
+   "blurb": "יוצאים לשדה עם קלפי מושגים, ובסוף הוועדה קוראת כל דף.",
+   "minutes": 15
+  },
+  {
+   "id": "shooter",
+   "name": "ליל הארכיון",
+   "blurb": "פתקים שתויקו לא נכון זוחלים אל השולחן. מתייקים כל אחד במגירה שלו.",
+   "minutes": 5
+  }
+ ]
+}

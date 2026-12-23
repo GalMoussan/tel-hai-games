@@ -1,0 +1,60 @@
+/* ליל הארכיון — greybox. Layout and feedback only; the look comes after the style review. */
+
+.loading { margin: auto; color: var(--muted); }
+.screen { display: flex; flex-direction: column; min-block-size: 0; flex: 1; inline-size: min(100%, 760px); align-self: center; }
+.scroll { flex: 1; overflow-y: auto; padding: 8px 12px; display: flex; flex-direction: column; gap: 10px; }
+.scroll > * { flex-shrink: 0; }
+.tray { display: flex; flex-direction: column; gap: 8px; padding: 8px 12px calc(10px + var(--safe-bottom)); }
+.hud { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-block-end: 1px solid var(--line); }
+.hud .title { flex: 1; font-size: 0.95rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-inline-size: 0; }
+.meter { font-weight: 700; font-size: 0.9rem; white-space: nowrap; }
+.big { font-size: 1.1rem; font-weight: 700; }
+.muted { color: var(--muted); }
+.lesson-pick { display: flex; align-items: center; gap: 8px; padding: 6px 0; }
+.lesson-pick .n { margin-inline-start: auto; color: var(--muted); font-size: 0.85rem; }
+
+/* The archive: lanes side by side (the first lane on the right), blots crawl down. */
+.night { block-size: 100%; }
+.archive { position: relative; flex: 1; display: flex; gap: 8px; padding: 8px; min-block-size: 0; overflow: hidden; }
+.lane { position: relative; flex: 1; border-inline: 1px dashed var(--line); }
+.blot { position: absolute; inset-inline: 2px; block-size: 84px; padding: 6px 8px; border-radius: 18px 14px 20px 12px; background: var(--surface); border: 2px solid var(--line); cursor: pointer; touch-action: manipulation; display: flex; flex-direction: column; justify-content: center; gap: 2px; overflow: hidden; }
+.blot .note { font-size: 0.95rem; line-height: 1.3; }
+.blot.aimed { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent); }
+.blot.split { border-style: dashed; border-color: var(--bad); }
+.tell-banner { position: absolute; inset-inline: 8px; inset-block-end: 8px; z-index: 3; padding: 8px 10px; border: 1px solid var(--bad); border-radius: var(--radius); background: var(--surface); font-size: 0.9rem; line-height: 1.4; }
+.tell-banner strong { color: var(--bad); }
+.between, .stain-flash { position: absolute; inset-inline: 0; inset-block-start: 40%; text-align: center; font-weight: 800; font-size: 1.3rem; pointer-events: none; }
+.stain-flash { color: var(--bad); }
+
+/* The desk: two loaded drawers, the shelf, the hint. */
+.desk { border-block-start: 2px solid var(--line); padding: 8px 12px calc(8px + var(--safe-bottom)); display: flex; flex-direction: column; gap: 8px; }
+.slots { display: flex; gap: 8px; }
+.slot { flex: 1; min-block-size: 64px; border-radius: var(--radius); border: 2px solid var(--line); background: var(--surface); font-weight: 700; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 6px; }
+.slot.armed { border-color: var(--accent); }
+.slot.reloading { opacity: 0.55; }
+.slot .sub { font-size: 0.75rem; color: var(--muted); font-weight: 400; }
+.slot.truth, .drawer.truth { border-color: var(--good); box-shadow: 0 0 0 3px var(--good); }
+.shelf { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.shelf-label { font-size: 0.85rem; color: var(--muted); }
+.drawer { min-block-size: 40px; padding: 4px 12px; border-radius: var(--radius); border: 1px dashed var(--line); background: var(--surface-2); }
+.drawer.lifted { border-style: solid; border-color: var(--accent); }
+.hint { font-size: 0.82rem; color: var(--muted); }
+.ledger-line { padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); display: flex; flex-direction: column; gap: 2px; }
+.status { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 4px 12px; }
+.set-name { font-size: 0.85rem; color: var(--muted); min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.budget { font-size: 0.82rem; font-weight: 700; white-space: nowrap; }
+.budget.short, .meter.short { color: var(--bad); }
+.splat { position: absolute; inset-inline: 30%; block-size: 64px; pointer-events: none; border-radius: 50%; background: var(--line) center / contain no-repeat; }
+
+/* Out of ink: the board says so, the drawers grey out. A refused tap says why on the slot and the hint. */
+.dry-banner { position: absolute; inset-inline: 8px; inset-block-start: 40%; z-index: 3; padding: 10px; text-align: center; font-weight: 800; background: var(--surface); border: 2px solid var(--bad); border-radius: var(--radius); color: var(--bad); }
+.desk.dry .slot, .desk.dry .drawer { opacity: 0.45; }
+.slot.refused { animation: nudge 0.3s; border-color: var(--bad); }
+.hint.refused { color: var(--bad); font-weight: 700; }
+@keyframes nudge { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+/* The first swap: the shelf glows once. */
+.shelf.glow .drawer { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent); }
+.between .sub { display: block; font-size: 0.95rem; font-weight: 600; }
+.rules p { margin: 0 0 6px; color: var(--muted); }
+.ledger p { margin: 0 0 4px; }
+.ledger .record { font-weight: 700; color: var(--good); }

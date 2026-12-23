@@ -1,0 +1,88 @@
+/* יומן שדה in ink & paper: the field notebook's own pieces. Fonts, palette and base rules come from
+   kit/ink.css (loaded first). */
+
+body.ink .points i { background: var(--fg); border-radius: 50% 40% 55% 45%; }
+body.ink .points i.used { background: transparent; outline: 1.5px solid var(--fg); }
+
+/* The site sketch */
+body.ink .scene-wrap { margin: 6px 12px 0; border-block-end: 1px dashed var(--line); }
+body.ink .scene { display: block; inline-size: 100%; block-size: auto; max-block-size: 22vh; }
+
+/* Situations: notebook pages with ruled lines and a handwritten clock */
+body.ink .target {
+  background-color: var(--surface);
+  background-image: repeating-linear-gradient(transparent 0 25px, #9fb3c22e 25px 26px);
+  border: 1px solid var(--line); border-inline-start: 3px double var(--fg);
+  border-radius: 2px; box-shadow: 3px 3px 0 #8967442e;
+}
+body.ink .target.armed { border-color: var(--accent); box-shadow: 3px 3px 0 #9e3b2b40; }
+body.ink .target .text { font-size: 1rem; line-height: 26px; }
+body.ink .cue { background: transparent; border-block-end: 2px solid #c9a24b; border-radius: 0; color: var(--fg); padding-inline: 2px; font-size: 0.82rem; }
+body.ink .clock { font-size: 1.3rem; color: var(--warn); }
+body.ink .clock.urgent { color: var(--bad); }
+body.ink .databar i { block-size: 14px; background: transparent; border: 1.5px solid var(--fg); border-radius: 2px; }
+body.ink .databar i.on { background: var(--good); }
+
+/* Committee: the ink monster and its speech bubble */
+body.ink .monster { border-style: solid; border-color: var(--fg); display: grid; grid-template-columns: 72px 1fr; column-gap: 10px; align-items: start; }
+body.ink .monster > * { grid-column: 2; }
+body.ink .monster .ink-monster { grid-column: 1; grid-row: 1 / span 3; inline-size: 72px; block-size: auto; }
+body.ink .monster .says { position: relative; background: #fff8e8; border: 1.5px solid var(--fg); border-radius: 14px 14px 14px 2px; padding: 6px 10px; font-size: 1rem; }
+body.ink .monster .from { font-size: 0.82rem; }
+
+/* Hand: index cards */
+body.ink .tray { background: linear-gradient(transparent, #e6d3a7 30%); border-block-start: 1.5px solid var(--fg); }
+body.ink .card {
+  background-color: #fbf3df; border: 1px solid var(--line); border-radius: 2px;
+  border-block-start: 3px solid var(--accent); box-shadow: 2px 3px 0 #8967443d; color: var(--fg);
+  background-image: repeating-linear-gradient(transparent 0 21px, #9fb3c233 21px 22px);
+}
+body.ink .card .name { font-family: var(--font-ui); font-weight: 700; } /* handwriting is too thin at card size */
+body.ink .card .en { color: var(--muted); font-style: italic; }
+body.ink .hand .card.lifted { border-color: var(--accent); box-shadow: 3px 6px 0 #9e3b2b4d; }
+
+/* Feedback floats become stamps */
+body.ink .float { font-family: var(--font-hand); font-size: 1.4rem; background: transparent; border: 2.5px solid currentColor; border-radius: 6px; transform: rotate(-6deg); padding: 0 10px; }
+
+/* Setup and reward */
+body.ink .offers .card .rule { color: var(--muted); }
+
+/* End: journal pages with seals; torn pages get a ragged edge */
+body.ink .page { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 2px; padding-inline-end: 72px; min-block-size: 76px; }
+body.ink .page .seal { position: absolute; inset-inline-end: 8px; inset-block-start: 8px; inline-size: 58px; block-size: 58px; transform: rotate(-12deg); display: grid; place-items: center; }
+body.ink .page .seal svg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
+body.ink .page .stamp-word { position: relative; font-size: 1.05rem; line-height: 1; text-align: center; }
+body.ink .page.torn, body.ink .page.missing {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 96% 96%, 92% 100%, 88% 95%, 84% 100%, 80% 96%, 76% 100%, 72% 95%, 68% 100%, 64% 96%, 60% 100%, 56% 95%, 52% 100%, 48% 96%, 44% 100%, 40% 95%, 36% 100%, 32% 96%, 28% 100%, 24% 95%, 20% 100%, 16% 96%, 12% 100%, 8% 95%, 4% 100%, 0 96%);
+  padding-block-end: 16px;
+}
+body.ink .page .stamp-word.bias, body.ink .page .stamp-word.torn { color: var(--bad); }
+body.ink .page .stamp-word.clean, body.ink .page .stamp-word.saved { color: var(--good); }
+
+/* Motion that lives on its own: monsters breathe, fed ones pulse; urgent clocks throb. */
+body.ink .ink-monster { animation: bob 2.8s ease-in-out infinite; transform-origin: 50% 90%; }
+body.ink .ink-monster.fed { animation: bob 1.6s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0) scale(1, 1); } 50% { transform: translateY(-3px) scale(1.03, 0.97); } }
+body.ink .clock.urgent { animation: throb 1s ease-in-out infinite; display: inline-block; }
+@keyframes throb { 50% { transform: scale(1.06); } }
+body.ink .person.annoyed { animation: tap 0.6s steps(2) infinite; }
+@keyframes tap { 50% { transform: translateX(1px); } }
+body.ink .stamp-overlay .stamp-word { font-family: var(--font-hand); color: var(--bad); }
+body.ink .coach { font-family: var(--font-ui); background: #fff8e6; border-color: var(--accent); box-shadow: 2px 2px 0 #8967443d; }
+body.ink .target.focused .text { font-size: 1.12rem; line-height: 28px; }
+body.ink .target.folded { background-image: none; }
+@media (prefers-reduced-motion: reduce) {
+  body.ink .ink-monster, body.ink .clock.urgent, body.ink .person.annoyed { animation: none; }
+}
+
+/* The committee's peak: the focused monster stands large above what it says. */
+body.ink .monster.focused { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+body.ink .monster.focused > * { grid-column: 1; }
+body.ink .monster.focused .ink-monster { grid-row: auto; inline-size: 140px; }
+body.ink .monster.folded { display: block; }
+body.ink .monster .says { font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; line-height: 1.5; }
+body.ink .site-lesson { margin: 4px 14px 0; font-size: 0.9rem; }
+body.ink .floats .float { font-size: 1.15rem; }
+body.ink .teach { background: #fff8e6; border-color: var(--fg); border-radius: 2px; font-family: var(--font-body); }
+body.ink .teach .truth { color: #50654c; }
+body.ink .card.truth { border-color: #50654c; box-shadow: 0 0 0 3px #50654c, 3px 3px 0 #8967442e; }

@@ -1,0 +1,326 @@
+{
+ "course": {
+  "slug": "devpsych",
+  "name": "פסיכולוגיה התפתחותית א'- יסודות בפסיכולוגיה התפתחותית",
+  "id": "722dfcfffa2f444cabd8610b53ee3303"
+ },
+ "lessons": [
+  {
+   "id": "13e2ff1367d146ee9f5173f5ec7cdcba",
+   "title": "שיעור 2",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "2b79f335b534465c9962d05a89ff20c4",
+   "title": "שיעור 3",
+   "date": "2026-11-04"
+  },
+  {
+   "id": "a4f443d469fa493b83f7ec20cf52a722",
+   "title": "שיעור 4",
+   "date": "2026-11-11"
+  },
+  {
+   "id": "83e0d549765e4e52a156bc6bf74a3554",
+   "title": "שיעור 5",
+   "date": "2026-11-18"
+  },
+  {
+   "id": "6b3511f63c444dbfaa1fbe448e072e42",
+   "title": "שיעור 6",
+   "date": "2026-12-02"
+  }
+ ],
+ "concepts": {
+  "13e2ff.C2": {
+   "label": "פנוטיפ",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C1": {
+   "label": "גנוטיפ",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C3": {
+   "label": "גן דומיננטי",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C4": {
+   "label": "גן רצסיבי",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C17": {
+   "label": "שינוי גנטי בקיצון",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C6": {
+   "label": "אפיגנטיקה",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C19": {
+   "label": "סביבה",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C18": {
+   "label": "תורשה",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C9": {
+   "label": "קורטיזול",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C10": {
+   "label": "חומצה פולית",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C11": {
+   "label": "תקופה קריטית",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C14": {
+   "label": "העברה בין-דורית",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C12": {
+   "label": "נשא של מחלה",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "13e2ff.C13": {
+   "label": "ביטוי גנטי",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "2b79f3.C5": {
+   "label": "סביבת מזו",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C4": {
+   "label": "סביבת מיקרו",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C6": {
+   "label": "סביבת אקסו",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C7": {
+   "label": "סביבת מקרו",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C12": {
+   "label": "תובנה ומודעות",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C13": {
+   "label": "שינוי התנהגותי בלבד",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C21": {
+   "label": "הורות מתירנית",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C22": {
+   "label": "הורות סמכותית",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "2b79f3.C20": {
+   "label": "הורות נוקשה",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "a4f443.C15": {
+   "label": "בכי כאב",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C17": {
+   "label": "בכי תסכול/כעס",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C16": {
+   "label": "בכי רעב",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C10": {
+   "label": "REM / שינה לא שקטה",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C11": {
+   "label": "non-REM / שינה רגילה",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C13": {
+   "label": "ערות לא פעילה",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C14": {
+   "label": "ערות פעילה",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C9": {
+   "label": "הצפה וכיבוי מערכת",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C5": {
+   "label": "תגובה לגירוי (אפגר)",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C4": {
+   "label": "נשימות (אפגר)",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C7": {
+   "label": "צבע עור (אפגר)",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C3": {
+   "label": "דופק (אפגר)",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "83e0d5.C1": {
+   "label": "בכי פיזיולוגי",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C2": {
+   "label": "בכי פסיכולוגי",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C3": {
+   "label": "בכי מובחן",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "13e2ff.C8": {
+   "label": "טמפרמנט",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "83e0d5.C13": {
+   "label": "יניקה (נרכשת)",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C12": {
+   "label": "רפלקס מציצה",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C20": {
+   "label": "מהראש אל הרגליים",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C21": {
+   "label": "מהמרכז לפריפריה",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C8": {
+   "label": "רפלקס מורו",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C10": {
+   "label": "רפלקס לפיתה (אחיזה)",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C9": {
+   "label": "רפלקס רתיעה",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "6b3511.C15": {
+   "label": "התקשרות בטוחה",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C16": {
+   "label": "התקשרות נמנעת",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C17": {
+   "label": "התקשרות אמביוולנטית",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C10": {
+   "label": "בסיס בטוח",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C11": {
+   "label": "מקום מבטחים",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C1": {
+   "label": "קשר כתוצר לוואי",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C2": {
+   "label": "התקשרות כצורך",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C8": {
+   "label": "ריבאונד",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C7": {
+   "label": "עיבוד אבל",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C12": {
+   "label": "היפוך תפקידים",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C3": {
+   "label": "חסך אמאי (שפיץ)",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "6b3511.C4": {
+   "label": "ניסוי הקופים",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "13e2ff.C5": {
+   "label": "ביולוגיה כמקשרת",
+   "lesson": "13e2ff1367d146ee9f5173f5ec7cdcba"
+  },
+  "a4f443.C6": {
+   "label": "טונוס שרירים (אפגר)",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "a4f443.C12": {
+   "label": "נמנום",
+   "lesson": "a4f443d469fa493b83f7ec20cf52a722"
+  },
+  "83e0d5.C11": {
+   "label": "רפלקס בבינסקי",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C14": {
+   "label": "רפלקס הצעידה",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C15": {
+   "label": "רפלקס הפניית הראש",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C17": {
+   "label": "רפלקס עצירת נשימה",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "83e0d5.C22": {
+   "label": "סנכרון מערכות",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  },
+  "6b3511.C5": {
+   "label": "החתמה",
+   "lesson": "6b3511f63c444dbfaa1fbe448e072e42"
+  },
+  "2b79f3.C2": {
+   "label": "גישת מקרו",
+   "lesson": "2b79f335b534465c9962d05a89ff20c4"
+  },
+  "83e0d5.C5": {
+   "label": "חרדת זרים",
+   "lesson": "83e0d549765e4e52a156bc6bf74a3554"
+  }
+ },
+ "games": [
+  {
+   "id": "roguelite",
+   "name": "יומן שדה",
+   "blurb": "יוצאים לשדה עם קלפי מושגים, ובסוף הוועדה קוראת כל דף.",
+   "minutes": 15
+  },
+  {
+   "id": "shooter",
+   "name": "ליל הארכיון",
+   "blurb": "פתקים שתויקו לא נכון זוחלים אל השולחן. מתייקים כל אחד במגירה שלו.",
+   "minutes": 5
+  }
+ ]
+}

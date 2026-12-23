@@ -1,0 +1,219 @@
+/* Shared RTL + Hebrew base for every skeleton.
+   UI flow uses logical properties (mirrors with dir="rtl"); the game world and thumb controls use
+   physical left/right on purpose (move with the left thumb, act with the right). */
+
+@font-face {
+  font-family: 'Heebo Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url(./fonts/heebo-hebrew-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Heebo Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url(./fonts/heebo-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Rubik Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 900;
+  src: url(./fonts/rubik-hebrew-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Rubik Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 900;
+  src: url(./fonts/rubik-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --font-ui: 'Heebo Variable', 'Arial Hebrew', system-ui, sans-serif;
+  --font-title: 'Rubik Variable', 'Heebo Variable', 'Arial Hebrew', system-ui, sans-serif;
+  --bg: #15131d;
+  --surface: #221f2e;
+  --surface-2: #2d2940;
+  --line: #3a3550;
+  --fg: #f4f2fb;
+  --muted: #aaa4c4;
+  --accent: #8f7ef7;
+  --good: #5ad19a;
+  --bad: #ff7a6b;
+  --warn: #ffc65c;
+  --radius: 14px;
+  --tap: 48px; /* minimum touch target */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.45;
+  letter-spacing: 0;          /* Hebrew is never letter-spaced */
+  text-transform: none;       /* no case in Hebrew; never uppercase English labels either */
+  hyphens: none;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+body.game {
+  overflow: hidden;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+h1, h2, h3, .title { font-family: var(--font-title); font-weight: 700; line-height: 1.2; margin: 0; }
+
+/* Full-screen stage that respects the iPhone notch and home bar. */
+.stage {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+  display: flex;
+  flex-direction: column;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 8px;
+  padding-inline: 12px;
+}
+
+.btn {
+  min-height: var(--tap);
+  min-width: var(--tap);
+  padding-inline: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--fg);
+  font: inherit;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.btn.primary { background: var(--accent); border-color: transparent; color: #120f1f; }
+.btn:active { transform: scale(0.97); }
+a.btn { text-decoration: none; }
+.btn.quiet { min-height: 40px; font-size: 0.9rem; padding-inline: 12px; }
+
+/* Shared pages: the AI-content note and the row of way-out links (kit/share.js). */
+.ai-note { margin: 0; padding: 8px 12px; border: 1px dashed var(--warn); border-radius: var(--radius); font-size: 0.85rem; line-height: 1.45; color: var(--fg); background: var(--surface); }
+.share-row { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-block: 2px;
+  padding-inline: 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.chip.bad { color: var(--bad); }
+.chip.good { color: var(--good); }
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+}
+
+/* Progress fills from the reading start (right in RTL). */
+.progress {
+  flex: 1;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  display: flex;
+  overflow: hidden;
+}
+.progress > .fill {
+  inline-size: calc(var(--p, 0) * 100%);
+  background: var(--accent);
+  border-radius: inherit;
+}
+
+/* A card whose text must fit its box (checked by the visual tests: no hidden overflow). */
+.card {
+  inline-size: 132px;
+  block-size: 176px;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow: hidden;
+}
+.card .name { font-family: var(--font-title); font-weight: 700; font-size: 1.05rem; line-height: 1.2; }
+.card .rule { font-size: 0.82rem; color: var(--muted); line-height: 1.35; }
+.card .cost { align-self: flex-start; }
+
+/* DOM text over a canvas world: positioned in world (physical) pixels. */
+.world { position: relative; overflow: hidden; }
+.world > canvas { display: block; inline-size: 100%; block-size: 100%; }
+.labels { position: absolute; inset: 0; pointer-events: none; }
+.world-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -100%);
+  padding-block: 2px;
+  padding-inline: 8px;
+  border-radius: 8px;
+  background: rgb(20 18 29 / 0.82);
+  border: 1px solid var(--line);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+/* Thumb controls: physical sides, not mirrored. */
+.thumb-left { position: absolute; left: calc(16px + var(--safe-left)); bottom: calc(16px + var(--safe-bottom)); }
+.thumb-right { position: absolute; right: calc(16px + var(--safe-right)); bottom: calc(16px + var(--safe-bottom)); }
+
+/* Short English/number runs isolated by kit/text.js stay on one line in running text. Narrow boxes
+   (cards, or anything marked .wrap-terms) let them wrap rather than overflow. */
+bdi.nw { white-space: nowrap; }
+.card bdi.nw, .wrap-terms bdi.nw { white-space: normal; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "משחקי השיעורים",
+ "short_name": "משחקי השיעורים",
+ "lang": "he",
+ "dir": "rtl",
+ "start_url": "hub/",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#15131d",
+ "theme_color": "#15131d",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
